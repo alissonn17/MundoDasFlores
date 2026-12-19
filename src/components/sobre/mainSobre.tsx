@@ -3,9 +3,9 @@ export default function Mainsobre(){
 
     return(
         <section className="w-full flex flex-col items-center">
-            <h1>Mundo das flores</h1>
+            <h1>Sobre</h1>
 
-            <p>Bem-vindo ao Mundo das Flores.</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Beatae pariatur labore repellat fuga. Tenetur dolorem id ipsa vitae, nulla molestias porro quas deleniti, qui laboriosam fugiat veniam, sint sed ullam!</p>
         </section>
     );
 }

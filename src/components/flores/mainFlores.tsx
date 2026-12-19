@@ -3,9 +3,10 @@ export default function Mainflores(){
 
     return(
         <section className="w-full flex flex-col items-center">
-            <h1>Mundo das flores</h1>
+            <h1>Flores</h1>
 
-            <p>Bem-vindo ao Mundo das Flores.</p>
+            {/* Secção contendo todos os cards das flores*/}
+            <section></section>
         </section>
     );
 }
